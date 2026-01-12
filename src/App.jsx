@@ -17,6 +17,11 @@ import {
   CheckoutProvider
 } from '@stripe/react-stripe-js/checkout';
 import "./App.css";
+import Home from "./Home";
+import { Navigate } from "react-router-dom";
+
+<Route path="/" element={<Navigate to="/home" />} />
+
 
 // Make sure to call loadStripe outside of a component’s render to avoid
 // recreating the Stripe object on every render.
@@ -84,6 +89,8 @@ export default function App() {
           <Routes>
             <Route path="/paymentIntents" element={<CheckoutForm2 />} />
             <Route path="/complete" element={<Complete />} />
+            <Route path="/home" element={<Home/ >}/>
+            <Route path="/" element={<Navigate to="/home" />} />
           </Routes>
         </CheckoutProvider>
           </Elements>
