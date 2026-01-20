@@ -12,14 +12,14 @@ const Home = () => {
           style={styles.button}
           onClick={() => navigate("/checkoutSessions")}
         >
-          Checkout session with Custom flow
+         Custom Integration with Checkout Sessions API
         </button>
 
         <button
           style={styles.button}
           onClick={() => navigate("/paymentIntents")}
         >
-          Payment Intents with Embedded form
+          Custom Integration with Payment Intents API
         </button>
 
         <button
@@ -29,11 +29,11 @@ const Home = () => {
           Stripe Hosted Checkout Page
         </button>
 
-<button
+        <button
           style={styles.button}
           onClick={() => navigate("/embedded")}
         >
-          Embedded Checkout Page
+         Stripe Hosted Embedded Checkout Page
         </button>
 
       </div>
